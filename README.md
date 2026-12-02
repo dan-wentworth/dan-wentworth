@@ -18,6 +18,12 @@ engineered properly, and testing AI so you can trust it.
 | 🌍 **[Travesía](https://github.com/dan-wentworth/travesia)** ([live demo](https://dan-wentworth.github.io/travesia/)) | A gamified 3D travel journal on a three.js globe, with trip playback, collectibles, messages in bottles and mini-games. It's content-driven and has no build step. | JavaScript · three.js · WebGL |
 | 🎮 **[Debris Dash](https://janruppert.itch.io/debrisdash)** (with Jan Ruppert) | A 2D arcade platformer where you climb an endless shaft while dodging falling blocks, with a magnetic gauntlet and a two-player mode. Playable in the browser. | Unity · C# |
 
+#### Certifications
+
+[![Google Cloud Certified: Associate Data Practitioner](https://img.shields.io/badge/Google%20Cloud%20Certified-Associate%20Data%20Practitioner-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/learn/certification/data-practitioner)
+
+**Google Cloud Certified: Associate Data Practitioner** (2026). Covers data preparation, ingestion and analysis, building and orchestrating data pipelines, and data management on Google Cloud (BigQuery, Cloud Storage, Dataflow, Looker).
+
 #### Tools I use
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
